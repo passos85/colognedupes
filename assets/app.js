@@ -41,10 +41,11 @@
   var pdd = $('#pdd'), qz = $('#quiz');
   if (!pdd && !qz) return;
   fetch(root + 'data/perfumes.json').then(function (r) { return r.json(); }).then(function (D) {
-    var F = { doce: 'Doces', fresco: 'Frescos', especiado: 'Especiados', noite: 'Noite', trabalho: 'Trabalho', date: 'Date', dia: 'Dia a dia' };
+    var CAT = { designer: 'Designer', nicho: 'Nicho', arabe: 'Árabes' };
+    var F = { doce: 'Doces', fresco: 'Frescos', floral: 'Florais', amadeirado: 'Amadeirados', especiado: 'Especiados', noite: 'Noite', trabalho: 'Trabalho', date: 'Date', dia: 'Dia a dia' };
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     var card = function (p) {
-      return '<a class="card" href="' + root + 'perfumes/' + p.id + '/"><small>' + esc(p.marca) + '</small><h3>' + esc(p.nome) + '</h3><p class="np">' +
+      return '<a class="card" href="' + root + 'perfumes/' + p.id + '/"><small>' + esc(p.marca) + (CAT[p.categoria] ? ' · ' + CAT[p.categoria] : '') + '</small><h3>' + esc(p.nome) + '</h3><p class="np">' +
         p.notas.slice(0, 3).map(function (x) { return '<span class="pill">' + esc(x) + '</span>'; }).join('') + '</p><div>' +
         p.tags.filter(function (t) { return F[t]; }).slice(0, 3).map(function (t) { return '<span class="pill g">' + F[t] + '</span>'; }).join('') + '</div></a>';
     };
@@ -54,24 +55,31 @@
     }
     if (qz) {
       var Q = [
-        { t: 'Que tipo de cheiro preferes?', o: [['doce', 'Doce e envolvente'], ['fresco', 'Fresco e limpo'], ['especiado', 'Quente e especiado']], f: 'tags' },
-        { t: 'Para quando é?', o: [['dia', 'Dia a dia'], ['trabalho', 'Trabalho'], ['noite', 'Noite'], ['date', 'Encontro']], f: 'ocasioes' },
-        { t: 'Para que altura do ano?', o: [['verao', 'Calor'], ['inverno', 'Frio'], ['todo', 'Tanto faz']], f: 'es' }
-      ], A = [], i = 0;
+        { t: 'Para quem é?', o: [['feminino', 'Mulher'], ['masculino', 'Homem'], ['todos', 'Tanto faz']] },
+        { t: 'Que tipo de cheiro preferes?', o: [['doce', 'Doce e envolvente'], ['fresco', 'Fresco e limpo'], ['floral', 'Floral'], ['amadeirado', 'Amadeirado'], ['especiado', 'Quente e especiado']] },
+        { t: 'Para quando é?', o: [['dia', 'Dia a dia'], ['trabalho', 'Trabalho'], ['noite', 'Noite'], ['date', 'Encontro']] },
+        { t: 'Para que altura do ano?', o: [['verao', 'Calor'], ['inverno', 'Frio'], ['todo', 'Tanto faz']] },
+        { t: 'Qual é o teu orçamento?', o: [['1', 'Até €50'], ['2', 'Até €100'], ['3', 'Até €200'], ['4', 'Sem limite']] }
+      ], A = [], i = 0, NQ = Q.length, RK = { ate50: 1, '50a100': 2, '100a200': 3, '200mais': 4 };
       var show = function () {
-        if (i < Q.length) {
-          qz.innerHTML = '<div class="st">PERGUNTA ' + (i + 1) + ' DE 3</div><h3>' + Q[i].t + '</h3><div class="opts">' +
+        if (i < NQ) {
+          qz.innerHTML = '<div class="st">PERGUNTA ' + (i + 1) + ' DE ' + NQ + '</div><h3>' + Q[i].t + '</h3><div class="opts">' +
             Q[i].o.map(function (o) { return '<button class="btn" type="button" data-v="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>';
           [].forEach.call(qz.querySelectorAll('button'), function (b) { b.onclick = function () { A[i] = b.dataset.v; i++; show(); }; });
           return;
         }
-        var sc = D.map(function (p) {
+        var okP = function (p) { return A[0] === 'todos' || p.perfil === A[0] || p.perfil === 'unissexo'; };
+        var pool = D.filter(function (p) { return okP(p) && (RK[p.preco] || 1) <= +A[4]; });
+        if (pool.length < 3) pool = D.filter(okP);
+        var sc = pool.map(function (p) {
           var s = 0;
-          if (p.tags.indexOf(A[0]) > -1) s += 3;
-          if (p.ocasioes.indexOf(A[1]) > -1 || (A[1] === 'date' && p.tags.indexOf('date') > -1)) s += 2;
+          if (p.tags.indexOf(A[1]) > -1) s += 3;
+          if (p.ocasioes.indexOf(A[2]) > -1 || (A[2] === 'date' && p.tags.indexOf('date') > -1)) s += 2;
           var e = p.estacao;
-          if (A[2] === 'verao' && /verão/.test(e)) s += 2; else if (A[2] === 'inverno' && /inverno/.test(e)) s += 2;
+          if (A[3] === 'verao' && /verão/.test(e)) s += 2; else if (A[3] === 'inverno' && /inverno/.test(e)) s += 2;
           if (/todo o ano/.test(e)) s += 1;
+          if (p.perfil === A[0]) s += 2;
+          if ((RK[p.preco] || 1) === +A[4]) s += 1;
           return [s, p];
         }).sort(function (a, b) { return b[0] - a[0] || (a[1].id < b[1].id ? -1 : 1); }).slice(0, 3);
         qz.innerHTML = '<div class="st">O TEU RESULTADO</div><h3>Experimenta estes</h3><div class="res">' +
