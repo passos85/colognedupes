@@ -1,0 +1,2462 @@
+[
+ {
+  "id": "asad",
+  "marca": "LATTAFA",
+  "nome": "ASAD",
+  "notas": [
+   "Pimenta",
+   "Tabaco",
+   "Baunilha",
+   "Especiado"
+  ],
+  "tags": [
+   "especiado",
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Perfil quente e especiado, com um fundo doce de baunilha. Tem presença e pede noites mais frescas.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "khamrah",
+  "marca": "LATTAFA",
+  "nome": "KHAMRAH",
+  "notas": [
+   "Canela",
+   "Tâmara",
+   "Praliné",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce, quente e envolvente: canela e tâmara dão um ar gourmand, com baunilha no final. Feito para o frio e para quem quer ser notado.",
+  "piramide": {
+   "topo": [
+    "Canela",
+    "Noz-moscada",
+    "Bergamota"
+   ],
+   "coracao": [
+    "Tâmaras",
+    "Praliné",
+    "Tuberosa"
+   ],
+   "base": [
+    "Baunilha",
+    "Fava tonka",
+    "Madeira de âmbar",
+    "Mirra",
+    "Benjoim"
+   ]
+  },
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "9pm",
+  "marca": "AFNAN",
+  "nome": "9PM",
+  "notas": [
+   "Maçã",
+   "Baunilha",
+   "Tonka",
+   "Quente"
+  ],
+  "tags": [
+   "doce",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "festa"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce e quente, com maçã à entrada e baunilha e tonka por baixo. Bom para saídas à noite; pode ser demasiado doce para o calor.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "cdnim",
+  "marca": "ARMAF",
+  "nome": "CLUB DE NUIT INTENSE MAN",
+  "notas": [
+   "Ananás",
+   "Fumado",
+   "Fresco",
+   "Potente"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Fresco e frutado, com um toque fumado e boa projeção. Funciona de dia e no escritório; convém não exagerar nas borrifadas.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "yara",
+  "marca": "LATTAFA",
+  "nome": "YARA",
+  "notas": [
+   "Orquídea",
+   "Tangerina",
+   "Baunilha",
+   "Almíscar"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Doce e cremoso, com um toque frutado de tangerina e um fundo suave de almíscar. Macio para o dia a dia, comercializado sobretudo para mulher.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "eclaire",
+  "marca": "LATTAFA",
+  "nome": "ECLAIRE",
+  "notas": [
+   "Caramelo",
+   "Leite",
+   "Baunilha",
+   "Doce"
+  ],
+  "tags": [
+   "doce",
+   "date"
+  ],
+  "ocasioes": [
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Gourmand muito doce, com caramelo e leite sobre baunilha. Cheira a sobremesa: confortável e ideal para o frio.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "honor",
+  "marca": "LATTAFA",
+  "nome": "HONOR & GLORY",
+  "notas": [
+   "Ananás",
+   "Cremoso",
+   "Canela",
+   "Pimenta"
+  ],
+  "tags": [
+   "especiado",
+   "doce",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Junta o frutado do ananás a um fundo cremoso e especiado de canela e pimenta. Versátil entre o dia e a noite.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "choco",
+  "marca": "AL REHAB",
+  "nome": "CHOCO MUSK",
+  "notas": [
+   "Baunilha",
+   "Almíscar",
+   "Chocolate",
+   "Doce"
+  ],
+  "tags": [
+   "doce",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Doce e suave, com chocolate e almíscar. Discreto e muito acessível, bom para o dia a dia e para quem não quer algo intenso.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "mandarin",
+  "marca": "ARMAF",
+  "nome": "MANDARIN SKY",
+  "notas": [
+   "Cítrico",
+   "Especiado",
+   "Fresco",
+   "Masculino"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Cítrico e fresco, com um toque especiado que lhe dá carácter. Funciona no escritório e nos dias quentes.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "ana",
+  "marca": "LATTAFA",
+  "nome": "ANA ABIYEDH WHITE",
+  "notas": [
+   "Laranja",
+   "Bergamota",
+   "Fresco",
+   "Elegante"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Cítrico e limpo, com laranja e bergamota. Leve e elegante, para o calor e para o trabalho, a um preço baixo.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "tres",
+  "marca": "ARMAF",
+  "nome": "TRES NUIT",
+  "notas": [
+   "Limão",
+   "Lavanda",
+   "Íris",
+   "Sândalo"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e outono",
+  "descricao": "Aromático e limpo: limão e lavanda à frente, com íris e sândalo a dar elegância. Discreto e adequado ao escritório.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "iconic",
+  "marca": "ARMAF",
+  "nome": "CLUB DE NUIT ICONIC",
+  "notas": [
+   "Frutado",
+   "Fresco",
+   "Suculento",
+   "Casual"
+  ],
+  "tags": [
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Frutado e fresco, com um lado suculento. Descontraído, para o dia a dia e ocasiões informais.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "supremacy",
+  "marca": "AFNAN",
+  "nome": "SUPREMACY SILVER",
+  "notas": [
+   "Frutado",
+   "Amadeirado",
+   "Fresco",
+   "Elegante"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Combina fruta fresca com madeiras para um resultado elegante e limpo. Escolha versátil para o trabalho e para o dia.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "amberoudgold",
+  "marca": "AL HARAMAIN",
+  "nome": "AMBER OUD GOLD EDITION",
+  "notas": [
+   "Bergamota",
+   "Melão",
+   "Ananás",
+   "Baunilha"
+  ],
+  "tags": [
+   "fresco",
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Fresco e doce ao mesmo tempo: bergamota, melão e ananás sobre baunilha. Mais caro, com carácter próprio para dias especiais.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "50a100"
+ },
+ {
+  "id": "amberoud",
+  "marca": "AL HARAMAIN",
+  "nome": "AMBER OUD",
+  "notas": [
+   "Alecrim",
+   "Cedro",
+   "Âmbar",
+   "Almíscar"
+  ],
+  "tags": [
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "outono e primavera",
+  "descricao": "Aromático e amadeirado, com alecrim e cedro sobre âmbar. Sóbrio e elegante, para o dia e para o escritório.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "badee",
+  "marca": "LATTAFA",
+  "nome": "BADEE AL OUD AMETHYST",
+  "notas": [
+   "Frutado",
+   "Oud",
+   "Madeirado",
+   "Intenso"
+  ],
+  "tags": [
+   "noite"
+  ],
+  "ocasioes": [
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Frutado, com oud e madeiras, de perfil intenso. Para a noite e para o frio, e para quem procura algo fora do habitual.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "hawas",
+  "marca": "RASASI",
+  "nome": "HAWAS FOR HIM",
+  "notas": [
+   "Maçã",
+   "Canela",
+   "Ameixa",
+   "Âmbar"
+  ],
+  "tags": [
+   "especiado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Frutado e especiado, com maçã e canela à entrada, ameixa e cardamomo no coração e âmbar com patchouli no fundo. Tem projeção e serve para noites e ocasiões em que queres ser notado.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "fakhar",
+  "marca": "LATTAFA",
+  "nome": "FAKHAR",
+  "notas": [
+   "Maçã",
+   "Gengibre",
+   "Lavanda",
+   "Tonka"
+  ],
+  "tags": [
+   "fresco",
+   "especiado",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Maçã e gengibre com lavanda e sálvia, sobre tonka, âmbar e cedro. Moderno e fácil de usar, do dia à noite.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "asadbourbon",
+  "marca": "LATTAFA",
+  "nome": "ASAD BOURBON",
+  "notas": [
+   "Lavanda",
+   "Cacau",
+   "Baunilha bourbon",
+   "Âmbar"
+  ],
+  "tags": [
+   "especiado",
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Quente e doce, com lavanda à entrada, cacau no coração e baunilha bourbon com âmbar no fundo. Confortável para o frio e para uma noite mais calma.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "asadelixir",
+  "marca": "LATTAFA",
+  "nome": "ASAD ELIXIR",
+  "notas": [
+   "Pimenta",
+   "Café",
+   "Âmbar",
+   "Baunilha"
+  ],
+  "tags": [
+   "especiado",
+   "doce",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Versão mais intensa da família Asad: pimenta e café à frente, com âmbar, baunilha e benjoim por baixo. Pensado para o frio e para quem quer projeção.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "fakharblack",
+  "marca": "LATTAFA",
+  "nome": "FAKHAR BLACK",
+  "notas": [
+   "Maçã",
+   "Gengibre",
+   "Lavanda",
+   "Tonka"
+  ],
+  "tags": [
+   "fresco",
+   "especiado",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Abre fresco, com maçã, bergamota e gengibre, e fecha em tonka e madeiras. Moderno e fácil de usar, do dia à noite.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "qaed",
+  "marca": "LATTAFA",
+  "nome": "QAED AL FURSAN",
+  "notas": [
+   "Ananás",
+   "Açafrão",
+   "Cedro",
+   "Âmbar"
+  ],
+  "tags": [
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Ananás suculento à entrada, com açafrão e um fundo de cedro e âmbar. Frutado e descontraído, para os dias quentes.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "qaedunlimited",
+  "marca": "LATTAFA",
+  "nome": "QAED AL FURSAN UNLIMITED",
+  "notas": [
+   "Coco",
+   "Ananás",
+   "Baunilha",
+   "Almíscar"
+  ],
+  "tags": [
+   "doce",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Tropical e cremoso: coco e ananás sobre baunilha, almíscar e sândalo. Leve e simpático, indicado para o verão e o dia a dia.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "alfursan",
+  "marca": "LATTAFA",
+  "nome": "AL FURSAN",
+  "notas": [
+   "Mel",
+   "Chocolate negro",
+   "Oud",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce e especiado, com mel e chocolate negro sobre oud, baunilha e âmbar. Intenso e envolvente, mais para a noite e para o frio.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "rebel",
+  "marca": "AFNAN",
+  "nome": "9PM REBEL",
+  "notas": [
+   "Ananás",
+   "Maçã verde",
+   "Baunilha",
+   "Caramelo"
+  ],
+  "tags": [
+   "doce",
+   "fresco",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Frutado e cremoso, com ananás e maçã verde à entrada e caramelo e baunilha por baixo. Energético e versátil.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "odyssey",
+  "marca": "ARMAF",
+  "nome": "ODYSSEY MEGA MAN",
+  "notas": [
+   "Cítrico",
+   "Menta",
+   "Gengibre",
+   "Tonka"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Cítrico e fresco, com menta e gengibre e um fundo de tonka e cedro. Limpo e moderno, bom para o trabalho e para o calor.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "untold",
+  "marca": "ARMAF",
+  "nome": "CLUB DE NUIT UNTOLD",
+  "notas": [
+   "Açafrão",
+   "Jasmim",
+   "Âmbar",
+   "Cedro"
+  ],
+  "tags": [
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Âmbar e açafrão com um toque de jasmim e cedro. Elegante, com um ar ambarado e limpo que serve a homem e a mulher.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "yaracandy",
+  "marca": "LATTAFA",
+  "nome": "YARA CANDY",
+  "notas": [
+   "Groselha-negra",
+   "Morango",
+   "Baunilha",
+   "Almíscar"
+  ],
+  "tags": [
+   "doce",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Doce e frutado, com groselha-negra e um toque de morango sobre baunilha e almíscar. Leve e divertido, comercializado para mulher.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "dukhan",
+  "marca": "LATTAFA",
+  "nome": "KHAMRAH DUKHAN",
+  "notas": [
+   "Mandarina",
+   "Tabaco",
+   "Praliné",
+   "Incenso"
+  ],
+  "tags": [
+   "especiado",
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Mais seco e fumado do que o Khamrah original: mandarina e especiarias à entrada, incenso no coração e tabaco com praliné no fundo. Para o frio e para a noite.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "raghba",
+  "marca": "LATTAFA",
+  "nome": "RAGHBA",
+  "notas": [
+   "Oud",
+   "Canela",
+   "Baunilha",
+   "Âmbar"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Oud doce e fumado, com canela e açafrão à frente e baunilha e âmbar no fundo. Uma boa porta de entrada para os perfumes de oud.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "hawasice",
+  "marca": "RASASI",
+  "nome": "HAWAS ICE",
+  "notas": [
+   "Maçã",
+   "Limão",
+   "Ameixa",
+   "Almíscar"
+  ],
+  "tags": [
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Fresco e frutado, com maçã, limão e anis-estrelado, e ameixa e flor de laranjeira no coração. Pensado para os dias quentes.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "turathi",
+  "marca": "AFNAN",
+  "nome": "TURATHI BLUE",
+  "notas": [
+   "Cítrico",
+   "Madeiras",
+   "Âmbar",
+   "Almíscar"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Cítrico e aquático, com madeiras e âmbar no fundo. Limpo e discreto, para o escritório e para o verão.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "urban",
+  "marca": "ARMAF",
+  "nome": "CLUB DE NUIT URBAN ELIXIR",
+  "notas": [
+   "Bergamota",
+   "Pimenta rosa",
+   "Lavanda",
+   "Âmbar"
+  ],
+  "tags": [
+   "especiado",
+   "fresco",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Bergamota e pimenta rosa à entrada, lavanda no coração e âmbar com cedro no fundo. Aromático e moderno.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "hayaati",
+  "marca": "LATTAFA",
+  "nome": "HAYAATI",
+  "notas": [
+   "Maçã",
+   "Bergamota",
+   "Canela",
+   "Baunilha"
+  ],
+  "tags": [
+   "fresco",
+   "especiado",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e outono",
+  "descricao": "Maçã e bergamota com um toque quente de canela e baunilha por baixo. Simples e confortável, uma boa escolha para quem está a começar.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "hayaatigold",
+  "marca": "LATTAFA",
+  "nome": "HAYAATI GOLD ELIXIR",
+  "notas": [
+   "Couro",
+   "Pêssego",
+   "Açafrão",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Couro doce com pêssego e açafrão sobre baunilha e âmbar. Mais marcante e quente, para a noite e para o frio.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "maleky",
+  "marca": "LATTAFA",
+  "nome": "HAYAATI AL MALEKY",
+  "notas": [
+   "Pimenta rosa",
+   "Gengibre",
+   "Cedro",
+   "Âmbar"
+  ],
+  "tags": [
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Pimenta rosa e gengibre à entrada, cedro e incenso no coração e âmbar no fundo. Quente e aromático.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "supoud",
+  "marca": "AFNAN",
+  "nome": "SUPREMACY IN OUD",
+  "notas": [
+   "Açafrão",
+   "Noz-moscada",
+   "Oud",
+   "Patchouli"
+  ],
+  "tags": [
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Açafrão e noz-moscada à entrada, com oud e notas doces no coração e patchouli no fundo. Um oud acessível e fácil de usar.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "sublime",
+  "marca": "LATTAFA",
+  "nome": "BADEE AL OUD SUBLIME",
+  "notas": [
+   "Maçã",
+   "Lichi",
+   "Ameixa",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Frutado e floral: maçã, lichi e rosa, com ameixa e jasmim, sobre musgo, baunilha e patchouli. Suave e unissexo.",
+  "piramide": null,
+  "verificado": true,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "eclairepistacio",
+  "marca": "LATTAFA",
+  "nome": "ECLAIRE PISTÁCIO",
+  "notas": [
+   "Pistácio",
+   "Creme",
+   "Doce",
+   "Gourmand"
+  ],
+  "tags": [
+   "doce",
+   "date"
+  ],
+  "ocasioes": [
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Variante gourmand da linha Eclaire, com pistácio cremoso e um lado de pastelaria. Muito doce e confortável: melhor para o frio e para quem gosta de cheiros de sobremesa.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "eclairebanoffi",
+  "marca": "LATTAFA",
+  "nome": "ECLAIRE BANOFFI",
+  "notas": [
+   "Banana",
+   "Doce de leite",
+   "Doce",
+   "Gourmand"
+  ],
+  "tags": [
+   "doce",
+   "date"
+  ],
+  "ocasioes": [
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Gourmand com banana e doce de leite, ao estilo banoffee. Muito doce e cremoso, mais indicado para o frio do que para o calor.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "khamrahqahwa",
+  "marca": "LATTAFA",
+  "nome": "KHAMRAH QAHWA",
+  "notas": [
+   "Café",
+   "Especiado",
+   "Baunilha",
+   "Tonka"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "A versão com café do Khamrah: especiarias e café à frente, com praliné, baunilha e fava tonka por baixo. Quente e gourmand, feito para o frio e para a noite.",
+  "piramide": {
+   "topo": [
+    "Canela",
+    "Cardamomo",
+    "Gengibre"
+   ],
+   "coracao": [
+    "Praliné",
+    "Frutas cristalizadas",
+    "Flores brancas"
+   ],
+   "base": [
+    "Café",
+    "Baunilha",
+    "Fava tonka",
+    "Almíscar"
+   ]
+  },
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "id": "detournoir",
+  "marca": "AL HARAMAIN",
+  "nome": "DETOUR NOIR",
+  "notas": [
+   "Lavanda",
+   "Maçã",
+   "Baunilha",
+   "Madeiras"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Aromático e quente: lavanda e maçã à entrada, com baunilha e madeiras por baixo. Elegante, para a noite e para o frio.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "maahir",
+  "marca": "LATTAFA",
+  "nome": "MAAHIR BLACK EDITION",
+  "notas": [
+   "Couro",
+   "Incenso",
+   "Pimenta preta",
+   "Escuro"
+  ],
+  "tags": [
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Escuro e marcante, com couro, incenso e pimenta preta. Pede noites frias e não é para quem procura algo discreto.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "fakharplatinum",
+  "marca": "LATTAFA",
+  "nome": "FAKHAR PLATINUM",
+  "notas": [
+   "Pau-santo",
+   "Incenso",
+   "Amadeirado",
+   "Limpo"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Amadeirado e limpo, com pau-santo e incenso. Sóbrio e fácil de usar no escritório e no dia a dia.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "id": "kismet",
+  "marca": "MAISON ALHAMBRA",
+  "nome": "KISMET MAGIC",
+  "notas": [
+   "Doce",
+   "Especiado",
+   "Amadeirado",
+   "Elegante"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce e especiado, com madeiras que lhe dão elegância. Um perfil quente para a noite e para o frio.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "teriaqintense",
+  "marca": "LATTAFA",
+  "nome": "TERIAQ INTENSE",
+  "notas": [
+   "Açafrão",
+   "Couro",
+   "Caramelo",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Quente e especiado, com açafrão e couro sobre caramelo e baunilha. Intenso e envolvente: pede noites frias.",
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "pridenebras",
+  "marca": "LATTAFA",
+  "nome": "PRIDE NEBRAS",
+  "notas": [
+   "Framboesa",
+   "Cacau",
+   "Baunilha",
+   "Âmbar"
+  ],
+  "tags": [
+   "doce",
+   "date",
+   "noite"
+  ],
+  "ocasioes": [
+   "date",
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce e gourmand, com framboesa e cacau sobre baunilha e âmbar. Pensado para o frio e para encontros.",
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "odysseydubaichocolat",
+  "marca": "ARMAF",
+  "nome": "ODYSSEY DUBAI CHOCOLAT",
+  "notas": [
+   "Pistácio",
+   "Café",
+   "Chocolate",
+   "Caramelo"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Gourmand de sobremesa, com pistácio, café e chocolate sobre caramelo. Muito doce: melhor para o frio e para quem gosta de cheiros comestíveis.",
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "sabahalward",
+  "marca": "AL WATANIAH",
+  "nome": "SABAH AL WARD",
+  "notas": [
+   "Mandarina",
+   "Cacau",
+   "Jasmim",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "primavera e outono",
+  "descricao": "Floral e cremoso, com mandarina e flor de laranjeira sobre cacau e baunilha. Suave e fácil de usar.",
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "victoria",
+  "marca": "LATTAFA",
+  "nome": "VICTORIA",
+  "notas": [
+   "Limão",
+   "Néroli",
+   "Baunilha",
+   "Cremoso"
+  ],
+  "tags": [
+   "doce",
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Doce e cítrico, com um toque de tarte de limão com merengue, néroli e baunilha. Leve e confortável para o dia a dia.",
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "haya",
+  "marca": "LATTAFA",
+  "nome": "HAYA",
+  "notas": [
+   "Rosa",
+   "Gardénia",
+   "Praliné",
+   "Âmbar"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "primavera e outono",
+  "descricao": "Floral e doce, com rosa e gardénia sobre praliné e âmbar. Cremoso e confortável.",
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "sheikhalshuyukhluxe",
+  "marca": "LATTAFA",
+  "nome": "SHEIKH AL SHUYUKH LUXE EDITION",
+  "notas": [
+   "Açafrão",
+   "Caramelo",
+   "Oud",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Especiado e doce, com açafrão e caramelo sobre oud e baunilha. Intenso, para o frio.",
+  "categoria": "arabe",
+  "perfil": "masculino",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "ajwad",
+  "marca": "LATTAFA",
+  "nome": "AJWAD",
+  "notas": [
+   "Frutado",
+   "Rosa",
+   "Almíscar",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Frutado e floral, com rosa e jasmim sobre almíscar e baunilha. Macio e fácil de usar. O formato habitual é de 60 ml.",
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "emaan",
+  "marca": "LATTAFA",
+  "nome": "EMAAN",
+  "notas": [
+   "Bergamota",
+   "Tuberosa",
+   "Baunilha",
+   "Almíscar"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Floral e luminoso, com bergamota e tuberosa sobre baunilha e almíscar. Elegante e discreto.",
+  "categoria": "arabe",
+  "perfil": "unissexo",
+  "preco": "ate50"
+ },
+ {
+  "piramide": null,
+  "verificado": false,
+  "id": "yaramoi",
+  "marca": "LATTAFA",
+  "nome": "YARA MOI",
+  "notas": [
+   "Jasmim",
+   "Pêssego",
+   "Caramelo",
+   "Sândalo"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Doce e macio, com jasmim e pêssego sobre caramelo e sândalo. Confortável para o dia a dia.",
+  "categoria": "arabe",
+  "perfil": "feminino",
+  "preco": "ate50"
+ },
+ {
+  "id": "lavieestbelle",
+  "marca": "LANCÔME",
+  "nome": "LA VIE EST BELLE",
+  "notas": [
+   "Íris",
+   "Praliné",
+   "Baunilha",
+   "Pera"
+  ],
+  "tags": [
+   "doce",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Doce e acolhedor, com praliné e baunilha por cima de uma íris suave. Um clássico que agrada a muita gente e dura bastante.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "libre",
+  "marca": "YVES SAINT LAURENT",
+  "nome": "LIBRE",
+  "notas": [
+   "Lavanda",
+   "Flor de laranjeira",
+   "Baunilha",
+   "Almíscar"
+  ],
+  "tags": [
+   "floral",
+   "doce",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Junta a frescura da lavanda a uma flor de laranjeira luminosa e um fundo de baunilha. Elegante e fácil de usar em quase tudo.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "blackopium",
+  "marca": "YVES SAINT LAURENT",
+  "nome": "BLACK OPIUM",
+  "notas": [
+   "Café",
+   "Baunilha",
+   "Flor branca",
+   "Pera"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date",
+   "festa"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Café e baunilha em versão sedutora. Pensado para a noite e para os meses frios.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "goodgirl",
+  "marca": "CAROLINA HERRERA",
+  "nome": "GOOD GIRL",
+  "notas": [
+   "Tuberosa",
+   "Jasmim",
+   "Cacau",
+   "Fava tonka"
+  ],
+  "tags": [
+   "doce",
+   "floral",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date",
+   "festa"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Flores brancas intensas com cacau e tonka. Tem presença e é feito para sair à noite.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "cocomademoiselle",
+  "marca": "CHANEL",
+  "nome": "COCO MADEMOISELLE",
+  "notas": [
+   "Laranja",
+   "Rosa",
+   "Patchouli",
+   "Almíscar branco"
+  ],
+  "tags": [
+   "floral",
+   "fresco",
+   "trabalho",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Fresco à entrada, com rosa e um patchouli limpo no fundo. Sofisticado e certeiro para o escritório.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "jadore",
+  "marca": "DIOR",
+  "nome": "J'ADORE",
+  "notas": [
+   "Ylang-ylang",
+   "Rosa",
+   "Jasmim",
+   "Pera"
+  ],
+  "tags": [
+   "floral",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Um bouquet de flores brancas e rosa, luminoso e feminino. Muito versátil durante o dia.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "paradoxe",
+  "marca": "PRADA",
+  "nome": "PARADOXE",
+  "notas": [
+   "Neroli",
+   "Âmbar",
+   "Almíscar",
+   "Baunilha"
+  ],
+  "tags": [
+   "floral",
+   "doce",
+   "dia",
+   "date"
+  ],
+  "ocasioes": [
+   "dia",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Flor de neroli com um fundo âmbar e almiscarado, moderno e envolvente sem ser pesado.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "flowerbomb",
+  "marca": "VIKTOR&ROLF",
+  "nome": "FLOWERBOMB",
+  "notas": [
+   "Jasmim",
+   "Rosa",
+   "Orquídea",
+   "Patchouli"
+  ],
+  "tags": [
+   "floral",
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Uma explosão de flores com um toque doce e patchouli. Romântico e intenso.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "alien",
+  "marca": "MUGLER",
+  "nome": "ALIEN",
+  "notas": [
+   "Jasmim sambac",
+   "Madeira de caxemira",
+   "Âmbar branco"
+  ],
+  "tags": [
+   "floral",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Jasmim radiante com madeiras e âmbar. Muito marcante: poucos borrifos chegam.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "borninromadonna",
+  "marca": "VALENTINO",
+  "nome": "DONNA BORN IN ROMA",
+  "notas": [
+   "Jasmim",
+   "Baunilha",
+   "Madeiras",
+   "Groselha preta"
+  ],
+  "tags": [
+   "doce",
+   "floral",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date",
+   "festa"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Jasmim e baunilha com um fundo amadeirado. Doce, moderno e popular nas saídas à noite.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "guccibloom",
+  "marca": "GUCCI",
+  "nome": "BLOOM",
+  "notas": [
+   "Tuberosa",
+   "Jasmim",
+   "Rangoon creeper"
+  ],
+  "tags": [
+   "floral",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Um jardim de flores brancas, natural e pouco doce. Para quem gosta de florais a sério.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "myway",
+  "marca": "GIORGIO ARMANI",
+  "nome": "MY WAY",
+  "notas": [
+   "Flor de laranjeira",
+   "Tuberosa",
+   "Baunilha",
+   "Cedro"
+  ],
+  "tags": [
+   "floral",
+   "doce",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Floral branco e limpo com um fundo de baunilha e cedro. Confortável para o dia a dia.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "feminino",
+  "preco": "100a200"
+ },
+ {
+  "id": "sauvage",
+  "marca": "DIOR",
+  "nome": "SAUVAGE",
+  "notas": [
+   "Bergamota",
+   "Pimenta",
+   "Ambroxan",
+   "Lavanda"
+  ],
+  "tags": [
+   "fresco",
+   "especiado",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Fresco e especiado, com um rasto forte de ambroxan. Um dos perfumes masculinos mais vendidos e mais reconhecíveis.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "bleudechanel",
+  "marca": "CHANEL",
+  "nome": "BLEU DE CHANEL",
+  "notas": [
+   "Toranja",
+   "Incenso",
+   "Cedro",
+   "Sândalo"
+  ],
+  "tags": [
+   "fresco",
+   "amadeirado",
+   "trabalho",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Cítrico e amadeirado, com um toque de incenso. Elegante, discreto e fácil de acertar.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "acquadigio",
+  "marca": "GIORGIO ARMANI",
+  "nome": "ACQUA DI GIÒ",
+  "notas": [
+   "Notas marinhas",
+   "Bergamota",
+   "Alecrim",
+   "Patchouli"
+  ],
+  "tags": [
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "O clássico fresco aquático. Limpo, leve e pensado para o calor.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "eros",
+  "marca": "VERSACE",
+  "nome": "EROS",
+  "notas": [
+   "Menta",
+   "Maçã verde",
+   "Fava tonka",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "fresco",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "festa",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Menta fresca com um fundo doce de baunilha e tonka. Chamativo e feito para sair.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "lemale",
+  "marca": "JEAN PAUL GAULTIER",
+  "nome": "LE MALE",
+  "notas": [
+   "Lavanda",
+   "Menta",
+   "Baunilha",
+   "Cardamomo"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Lavanda e baunilha com especiarias. Um clássico doce e confortável para as noites frias.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "onemillion",
+  "marca": "RABANNE",
+  "nome": "1 MILLION",
+  "notas": [
+   "Toranja",
+   "Canela",
+   "Couro",
+   "Âmbar"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "festa"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Especiado e doce, com canela e âmbar. Forte e pensado para festas.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "borninromauomo",
+  "marca": "VALENTINO",
+  "nome": "UOMO BORN IN ROMA",
+  "notas": [
+   "Notas minerais",
+   "Sálvia",
+   "Gengibre",
+   "Vetiver"
+  ],
+  "tags": [
+   "fresco",
+   "amadeirado",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Mineral e amadeirado com um toque de gengibre. Moderno e fácil de usar de dia e à noite.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "yedp",
+  "marca": "YVES SAINT LAURENT",
+  "nome": "Y EAU DE PARFUM",
+  "notas": [
+   "Maçã",
+   "Gengibre",
+   "Sálvia",
+   "Âmbar"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho",
+   "noite"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Fresco e aromático com um fundo âmbar. Muito versátil, do escritório ao jantar.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "lunarossacarbon",
+  "marca": "PRADA",
+  "nome": "LUNA ROSSA CARBON",
+  "notas": [
+   "Lavanda",
+   "Bergamota",
+   "Patchouli",
+   "Ambroxan"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Limpo e metálico, com lavanda e bergamota. Uma escolha segura para o dia a dia.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "50a100"
+ },
+ {
+  "id": "diorhommeintense",
+  "marca": "DIOR",
+  "nome": "DIOR HOMME INTENSE",
+  "notas": [
+   "Íris",
+   "Pera",
+   "Ambreta",
+   "Cedro"
+  ],
+  "tags": [
+   "amadeirado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date",
+   "trabalho"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Íris aveludada com madeiras. Refinado e diferente do habitual masculino.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "designer",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "br540",
+  "marca": "MAISON FRANCIS KURKDJIAN",
+  "nome": "BACCARAT ROUGE 540",
+  "notas": [
+   "Açafrão",
+   "Jasmim",
+   "Âmbar gris",
+   "Cedro"
+  ],
+  "tags": [
+   "doce",
+   "amadeirado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Doce, arejado e muito reconhecível, com açafrão e âmbar. Um dos perfumes de nicho mais falados.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "200mais"
+ },
+ {
+  "id": "santal33",
+  "marca": "LE LABO",
+  "nome": "SANTAL 33",
+  "notas": [
+   "Sândalo",
+   "Cedro",
+   "Couro",
+   "Cardamomo"
+  ],
+  "tags": [
+   "amadeirado",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "outono e primavera",
+  "descricao": "Sândalo cremoso com couro e cardamomo. Seco, urbano e muito associado ao nicho.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "200mais"
+ },
+ {
+  "id": "gypsywater",
+  "marca": "BYREDO",
+  "nome": "GYPSY WATER",
+  "notas": [
+   "Bergamota",
+   "Pinho",
+   "Incenso",
+   "Baunilha"
+  ],
+  "tags": [
+   "fresco",
+   "amadeirado",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e outono",
+  "descricao": "Pinho e incenso com um fundo suave de baunilha. Natural, calmo e diferente.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "200mais"
+ },
+ {
+  "id": "aventus",
+  "marca": "CREED",
+  "nome": "AVENTUS",
+  "notas": [
+   "Ananás",
+   "Bétula",
+   "Groselha preta",
+   "Almíscar"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "noite"
+  ],
+  "ocasioes": [
+   "dia",
+   "noite",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Fruta e fumo suave com almíscar. Muito famoso e muito copiado no mundo masculino.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "masculino",
+  "preco": "200mais"
+ },
+ {
+  "id": "layton",
+  "marca": "PARFUMS DE MARLY",
+  "nome": "LAYTON",
+  "notas": [
+   "Maçã",
+   "Lavanda",
+   "Baunilha",
+   "Cardamomo"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Maçã, lavanda e baunilha especiada. Agrada a muita gente e tem bom rasto.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "masculino",
+  "preco": "200mais"
+ },
+ {
+  "id": "jazzclub",
+  "marca": "MAISON MARGIELA",
+  "nome": "REPLICA JAZZ CLUB",
+  "notas": [
+   "Rum",
+   "Tabaco",
+   "Baunilha",
+   "Pimenta rosa"
+  ],
+  "tags": [
+   "doce",
+   "noite",
+   "date"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Rum e tabaco doce, como um bar antigo. Confortável e quente.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "masculino",
+  "preco": "100a200"
+ },
+ {
+  "id": "fireplace",
+  "marca": "MAISON MARGIELA",
+  "nome": "REPLICA BY THE FIREPLACE",
+  "notas": [
+   "Castanha",
+   "Cravinho",
+   "Baunilha",
+   "Madeira fumada"
+  ],
+  "tags": [
+   "doce",
+   "amadeirado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "dia"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Castanhas assadas e madeira fumada. O cheiro de uma lareira acesa no inverno.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "100a200"
+ },
+ {
+  "id": "woodsage",
+  "marca": "JO MALONE LONDON",
+  "nome": "WOOD SAGE & SEA SALT",
+  "notas": [
+   "Sal marinho",
+   "Sálvia",
+   "Ambreta",
+   "Toranja"
+  ],
+  "tags": [
+   "fresco",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Salgado e fresco, como um passeio na praia. Leve e discreto.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "100a200"
+ },
+ {
+  "id": "lovedontbeshy",
+  "marca": "KILIAN PARIS",
+  "nome": "LOVE, DON'T BE SHY",
+  "notas": [
+   "Flor de laranjeira",
+   "Marshmallow",
+   "Baunilha",
+   "Rosa"
+  ],
+  "tags": [
+   "doce",
+   "floral",
+   "date",
+   "noite"
+  ],
+  "ocasioes": [
+   "date",
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Marshmallow e flor de laranjeira, doce e envolvente. Para quem gosta de gourmands.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "feminino",
+  "preco": "200mais"
+ },
+ {
+  "id": "naxos",
+  "marca": "XERJOFF",
+  "nome": "NAXOS",
+  "notas": [
+   "Tabaco",
+   "Mel",
+   "Lavanda",
+   "Baunilha"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite",
+   "date"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Tabaco com mel e lavanda. Rico, doce e muito elogiado.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "200mais"
+ },
+ {
+  "id": "tobaccovanille",
+  "marca": "TOM FORD",
+  "nome": "TOBACCO VANILLE",
+  "notas": [
+   "Tabaco",
+   "Baunilha",
+   "Cacau",
+   "Especiarias"
+  ],
+  "tags": [
+   "doce",
+   "especiado",
+   "noite"
+  ],
+  "ocasioes": [
+   "noite"
+  ],
+  "estacao": "outono e inverno",
+  "descricao": "Tabaco e baunilha densos, com cacau. Muito intenso e duradouro.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "200mais"
+ },
+ {
+  "id": "notaperfume",
+  "marca": "JULIETTE HAS A GUN",
+  "nome": "NOT A PERFUME",
+  "notas": [
+   "Ambroxan"
+  ],
+  "tags": [
+   "fresco",
+   "dia",
+   "trabalho"
+  ],
+  "ocasioes": [
+   "dia",
+   "trabalho"
+  ],
+  "estacao": "todo o ano",
+  "descricao": "Uma única nota limpa, a pele lavada. Discreto, para quem não gosta de perfumes fortes.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "50a100"
+ },
+ {
+  "id": "philosykos",
+  "marca": "DIPTYQUE",
+  "nome": "PHILOSYKOS",
+  "notas": [
+   "Figo",
+   "Folha de figueira",
+   "Cedro",
+   "Coco"
+  ],
+  "tags": [
+   "fresco",
+   "amadeirado",
+   "dia"
+  ],
+  "ocasioes": [
+   "dia"
+  ],
+  "estacao": "primavera e verão",
+  "descricao": "Figo verde e folhas de figueira. Natural, solar e muito diferente dos perfumes habituais.",
+  "piramide": null,
+  "verificado": false,
+  "categoria": "nicho",
+  "perfil": "unissexo",
+  "preco": "100a200"
+ }
+]

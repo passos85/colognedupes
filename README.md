@@ -82,19 +82,25 @@ Modelo (copia, muda os valores e mantém as aspas e as vírgulas):
  "estacao": "outono e inverno",
  "descricao": "Uma ou duas frases sobre o cheiro, sem comparar com marcas.",
  "piramide": null,
- "verificado": false
+ "verificado": false,
+ "categoria": "designer",
+ "perfil": "feminino",
+ "preco": "100a200"
 }
 ```
 
 - `id`: único, só letras minúsculas sem acentos e números, sem espaços.
-- `tags` válidas: `doce fresco especiado noite trabalho date dia`.
+- `tags` válidas: `doce fresco floral amadeirado especiado noite trabalho date dia`.
+- `categoria`: `designer`, `nicho` ou `arabe`.
+- `perfil`: `feminino`, `masculino` ou `unissexo` (como o perfume é vendido).
+- `preco` (faixa indicativa do frasco grande): `ate50`, `50a100`, `100a200` ou `200mais`. Confirma o preço numa loja portuguesa antes de mudar.
 - `ocasioes` válidas: `noite date festa dia trabalho`.
 - `estacao`: por exemplo `todo o ano`, `outono e inverno`, `primavera e verão`.
 - `verificado`: `false` mostra o aviso de "notas aproximadas". Põe `true` só quando confirmares as notas.
 - Para corrigir um perfume, edita o bloco dele no mesmo ficheiro. Para apagar, remove o bloco todo (e a vírgula que sobrar).
 
 ### Sem Actions (alternativa)
-Corre `python3 tools/build.py` no teu computador (precisa só de Python 3) e envia para o GitHub os ficheiros alterados: **Add file → Upload files**, arrastando as pastas `perfumes`, `vibe` e os ficheiros `data/perfumes.json` e `sitemap.xml`.
+Corre `python3 tools/build.py` no teu computador (precisa só de Python 3) e envia para o GitHub os ficheiros alterados: **Add file → Upload files**, arrastando as pastas `perfumes`, `vibe`, `para`, `categoria`, `preco` e os ficheiros `data/perfumes.json` e `sitemap.xml`.
 
 ## 6. Notas legais e boas práticas
 
@@ -102,3 +108,10 @@ Corre `python3 tools/build.py` no teu computador (precisa só de Python 3) e env
 - Preenche `"contacto"` em `data/site.json` com um email de contacto (aparece na página de privacidade).
 - A página `/privacidade/` é um texto-base; não substitui aconselhamento jurídico.
 - Fontes (Cormorant Garamond e Montserrat) alojadas no próprio site, com licença OFL em `assets/fonts/`.
+
+## 6. Contar visitas (GoatCounter, sem cookies)
+
+1. Cria conta grátis em goatcounter.com e escolhe um código (por exemplo `colognedupes`). O painel fica em `colognedupes.goatcounter.com`.
+2. No GitHub abre `data/site.json`, clica no lápis e preenche: `"analytics": { "goatcounter": "colognedupes" }`. Faz *Commit changes*.
+3. Quando o "Publicar site" ficar verde, as visitas começam a contar. A página de privacidade passa a dizer que o site conta visitas sem cookies.
+4. Usa estes links na bio, para ver de onde vêm as visitas: TikTok `https://colognedupes.site/?ref=tiktok`, Instagram `https://colognedupes.site/?ref=instagram`.
